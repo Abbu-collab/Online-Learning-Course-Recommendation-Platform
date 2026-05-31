@@ -1,0 +1,131 @@
+@import './global.css';
+
+.dashboard {
+  min-height: 100vh;
+  background-color: var(--light-color);
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+}
+
+.dashboard-nav {
+  background-color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.dashboard-nav .btn {
+  background-color: var(--primary-color);
+  color: white;
+  margin: 0;
+}
+
+.dashboard-nav .btn:hover {
+  background-color: #4f46e5;
+}
+
+.dashboard-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.recommendations-section h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: var(--dark-color);
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  background: white;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.course-card h3 {
+  padding: 1rem 1rem 0.5rem;
+  font-size: 1.125rem;
+  color: var(--dark-color);
+}
+
+.course-card .instructor {
+  padding: 0 1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.course-card .category {
+  padding: 0 1rem;
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1e40af;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0.5rem 1rem;
+}
+
+.course-card p {
+  padding: 0.5rem 1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.recommendation-score {
+  padding: 0.5rem 1rem;
+  background-color: var(--light-color);
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.course-card .btn {
+  margin: 1rem;
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+}
